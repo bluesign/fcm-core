@@ -1,0 +1,287 @@
+{
+	"contracts": {
+		"DeFiActions": {
+			"source": "./FlowActions/cadence/contracts/interfaces/DeFiActions.cdc",
+			"aliases": {
+				"testing": "0000000000000006"
+			}
+		},
+		"DeFiActionsUtils": {
+			"source": "./FlowActions/cadence/contracts/utils/DeFiActionsUtils.cdc",
+			"aliases": {
+				"testing": "0000000000000006"
+			}
+		},
+		"FCMConnectors": {
+			"source": "./cadence/contracts/FCMConnectors.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMDepositLimiter": {
+			"source": "./cadence/contracts/FCMDepositLimiter.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMEntitlements": {
+			"source": "./cadence/contracts/FCMEntitlements.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMGovernanceExt": {
+			"source": "./cadence/contracts/FCMGovernanceExt.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMInsuranceFee": {
+			"source": "./cadence/contracts/FCMInsuranceFee.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMLiquidation": {
+			"source": "./cadence/contracts/FCMLiquidation.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMLiquidationExt": {
+			"source": "./cadence/contracts/FCMLiquidationExt.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMInterestRates": {
+			"source": "./cadence/contracts/FCMInterestRates.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMInterfaces": {
+			"source": "./cadence/contracts/FCMInterfaces.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMPoolFactory": {
+			"source": "./cadence/contracts/FCMPoolFactory.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMPoolHealth": {
+			"source": "./cadence/contracts/FCMPoolHealth.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMPosition": {
+			"source": "./cadence/contracts/FCMPosition.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMStabilityFee": {
+			"source": "./cadence/contracts/FCMStabilityFee.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMTokenState": {
+			"source": "./cadence/contracts/FCMTokenState.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FCMTypes": {
+			"source": "./cadence/contracts/FCMTypes.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FlowCreditMarket": {
+			"source": "./cadence/contracts/FlowCreditMarket.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"FlowCreditMarketMath": {
+			"source": "./cadence/lib/FlowCreditMarketMath.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"MOET": {
+			"source": "./cadence/contracts/MOET.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"MockOracle": {
+			"source": "./cadence/contracts/mocks/MockOracle.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"MockYieldToken": {
+			"source": "./cadence/contracts/mocks/MockYieldToken.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"MockDexSwapper": {
+			"source": "./cadence/contracts/mocks/MockDexSwapper.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		},
+		"MockFlowCreditMarketConsumer": {
+			"source": "./cadence/contracts/mocks/MockFlowCreditMarketConsumer.cdc",
+			"aliases": {
+				"testing": "0000000000000008"
+			}
+		},
+		"FungibleTokenConnectors": {
+			"source": "./FlowActions/cadence/contracts/connectors/FungibleTokenConnectors.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		}
+	},
+	"dependencies": {
+		"FlowTransactionScheduler": {
+			"source": "mainnet://e467b9dd11fa00df.FlowTransactionScheduler",
+			"hash": "23157cf7d70534e45b0ab729133232d0ffb3cdae52661df1744747cb1f8c0495",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "e467b9dd11fa00df",
+				"testnet": "8c5303eaa26202d6"
+			}
+		},
+		"FlowFees": {
+			"source": "mainnet://f919ee77447b7497.FlowFees",
+			"hash": "",
+			"aliases": {
+				"emulator": "e5a8b7f23e8b548f",
+				"mainnet": "f919ee77447b7497",
+				"testnet": "912d5440f7e3769e"
+			}
+		},
+		"FlowStorageFees": {
+			"source": "mainnet://e467b9dd11fa00df.FlowStorageFees",
+			"hash": "",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "e467b9dd11fa00df",
+				"testnet": "8c5303eaa26202d6"
+			}
+		},
+		"Burner": {
+			"source": "mainnet://f233dcee88fe0abe.Burner",
+			"hash": "71af18e227984cd434a3ad00bb2f3618b76482842bae920ee55662c37c8bf331",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "f233dcee88fe0abe",
+				"testnet": "9a0766d93b6608b7"
+			}
+		},
+		"FlowToken": {
+			"source": "mainnet://1654653399040a61.FlowToken",
+			"hash": "f82389e2412624ffa439836b00b42e6605b0c00802a4e485bc95b8930a7eac38",
+			"aliases": {
+				"emulator": "0ae53cb6e3f42a79",
+				"mainnet": "1654653399040a61",
+				"testnet": "7e60df042a9c0868"
+			}
+		},
+		"FungibleToken": {
+			"source": "mainnet://f233dcee88fe0abe.FungibleToken",
+			"hash": "4b74edfe7d7ddfa70b703c14aa731a0b2e7ce016ce54d998bfd861ada4d240f6",
+			"aliases": {
+				"emulator": "ee82856bf20e2aa6",
+				"mainnet": "f233dcee88fe0abe",
+				"testnet": "9a0766d93b6608b7"
+			}
+		},
+		"FungibleTokenMetadataViews": {
+			"source": "mainnet://f233dcee88fe0abe.FungibleTokenMetadataViews",
+			"hash": "70477f80fd7678466c224507e9689f68f72a9e697128d5ea54d19961ec856b3c",
+			"aliases": {
+				"emulator": "ee82856bf20e2aa6",
+				"mainnet": "f233dcee88fe0abe",
+				"testnet": "9a0766d93b6608b7"
+			}
+		},
+		"MetadataViews": {
+			"source": "mainnet://1d7e57aa55817448.MetadataViews",
+			"hash": "b290b7906d901882b4b62e596225fb2f10defb5eaaab4a09368f3aee0e9c18b1",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "1d7e57aa55817448",
+				"testnet": "631e88ae7f1d7c20"
+			}
+		},
+		"NonFungibleToken": {
+			"source": "mainnet://1d7e57aa55817448.NonFungibleToken",
+			"hash": "a258de1abddcdb50afc929e74aca87161d0083588f6abf2b369672e64cf4a403",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "1d7e57aa55817448",
+				"testnet": "631e88ae7f1d7c20"
+			}
+		},
+		"ViewResolver": {
+			"source": "mainnet://1d7e57aa55817448.ViewResolver",
+			"hash": "374a1994046bac9f6228b4843cb32393ef40554df9bd9907a702d098a2987bde",
+			"aliases": {
+				"emulator": "f8d6e0586b0a20c7",
+				"mainnet": "1d7e57aa55817448",
+				"testnet": "631e88ae7f1d7c20"
+			}
+		}
+	},
+	"networks": {
+		"emulator": "127.0.0.1:3569",
+		"mainnet": "access.mainnet.nodes.onflow.org:9000",
+		"testing": "127.0.0.1:3569",
+		"testnet": "access.devnet.nodes.onflow.org:9000"
+	},
+	"accounts": {
+		"emulator-account": {
+			"address": "f8d6e0586b0a20c7",
+			"key": {
+				"type": "file",
+				"location": "emulator-account.pkey"
+			}
+		}
+	},
+	"deployments": {
+		"emulator": {
+			"emulator-account": [
+				"FlowCreditMarketMath",
+				{
+					"name": "MOET",
+					"args": [
+						{
+							"value": "1000000.00000000",
+							"type": "UFix64"
+						}
+					]
+				},
+				"FCMEntitlements",
+				"FCMInterfaces",
+				"FCMTypes",
+				"FCMTokenState",
+				"FCMInterestRates",
+				"FCMPosition",
+				"FCMPoolHealth",
+				"FlowCreditMarket",
+				"FCMConnectors",
+				"FCMPoolFactory"
+			]
+		}
+	}
+}
